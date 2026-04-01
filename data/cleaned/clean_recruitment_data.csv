@@ -1,0 +1,393 @@
+candidate_id,candidate_name,role_title,department,location,region,recruiter,application_date,interview_date,offer_date,hire_date,status,source,years_experience,education_level,expected_salary,offered_salary,demographic_group,age_group,date_issue
+C0146,Amelia Jackson,hr analyst,hr,seattle,West,Maria Gomez,2024-10-03,2024-10-10,2024-10-17,,Offered,career fair,10,Bootcamp,93371.0,90314.0,Group D,20-29,False
+C0335,Mia Brown,recruiting specialist,recruiting,denver,West,David Kim,2024-06-11,,,,Applied,linkedin,7,Master's,65248.0,,Group A,30-39,False
+C0176,Evelyn Martin,talent coordinator,people analytics,chicago,West,Kevin Chen,2024-05-31,2024-06-16,2024-06-19,2024-06-22,Hired,career fair,7,Master's,56851.0,63813.0,Group C,20-29,False
+C0370,Charlotte Anderson,business analyst,people analytics,miami,South,David Kim,2024-05-09,,,,Applied,indeed,9,Master's,100160.0,,Group B,20-29,False
+C0279,Lucas Harris,business analyst,recruiting,denver,West,Unknown,2024-02-12,2024-02-18,2024-02-22,,Offered,company website,5,Bachelor's,83678.0,91348.0,Group C,30-39,False
+C0074,Ava Jackson,recruiting specialist,operations,seattle,West,Ashley Brown,2024-05-23,2024-05-27,2024-06-03,2024-06-08,Hired,agency,9,Bootcamp,76746.0,79010.0,Group A,50+,False
+C0133,Amelia Taylor,data analyst,operations,boston,Northeast,Unknown,2024-10-05,2024-10-20,,,Rejected,company website,9,Associate,94343.0,,Group C,20-29,False
+C0138,Emma Anderson,recruiter,operations,chicago,South,Kevin Chen,2024-02-27,2024-03-11,2024-03-15,,Offered,agency,4,Bootcamp,62636.0,69614.0,Group B,50+,False
+C0031,Amelia Taylor,workforce analyst,operations,boston,Northeast,Kevin Chen,2024-12-05,2024-12-18,2024-12-21,2025-01-04,Hired,career fair,4,Bootcamp,83780.0,82628.0,Group B,20-29,False
+C0071,Elijah Harris,business analyst,hr,miami,South,Kevin Chen,2024-04-25,2024-05-10,2024-05-20,2024-05-27,Hired,referral,1,Associate,59224.0,55703.0,Group A,50+,False
+C0095,Sophia Smith,talent coordinator,people analytics,boston,Northeast,Unknown,2024-06-22,2024-06-26,2024-07-03,2024-07-06,Hired,company website,6,Associate,76789.0,77190.0,Group C,40-49,False
+C0369,Mason Harris,data analyst,people analytics,seattle,West,Sarah Lee,2024-12-30,2025-01-03,,,Rejected,indeed,2,Master's,100407.0,,Group B,30-39,False
+C0091,Elijah Johnson,talent coordinator,operations,chicago,West,David Kim,2024-03-29,2024-04-05,,,Rejected,agency,4,Master's,62928.0,,Group A,30-39,False
+C0327,Emma Harris,operations analyst,hr,seattle,West,Ashley Brown,2024-02-10,2024-02-26,,,Interviewed,career fair,3,Master's,67234.0,,Group D,50+,False
+C0057,Logan Jackson,data analyst,hr,denver,West,Unknown,2024-05-27,2024-06-13,2024-06-22,2024-06-25,Hired,career fair,8,Bachelor's,58586.0,54058.0,Group B,40-49,False
+C0010,Emma Martin,operations analyst,people analytics,chicago,Midwest,Unknown,2024-10-17,2024-10-22,,,Rejected,referral,3,Associate,107541.0,,Group B,20-29,False
+C0248,Noah White,data analyst,recruiting,boston,Northeast,John Patel,2024-03-18,,,,Applied,company website,0,Bootcamp,107071.0,,Group C,50+,False
+C0197,James Harris,data analyst,people analytics,miami,South,David Kim,2024-09-12,2024-09-17,2024-09-27,2024-09-29,Hired,linkedin,1,Master's,65799.0,66715.0,Group D,50+,False
+C0232,Olivia Thomas,workforce analyst,hr,chicago,Midwest,Unknown,2024-07-21,2024-07-25,2024-08-04,,Offered,company website,4,Bootcamp,55174.0,59532.0,Group B,50+,False
+C0193,Noah Smith,talent coordinator,people analytics,dallas,South,John Patel,2024-03-02,2024-03-18,,,Interviewed,company website,11,Bootcamp,72516.0,,Group A,20-29,False
+C0240,Logan Harris,workforce analyst,recruiting,chicago,Midwest,John Patel,2024-06-28,2024-07-12,2024-07-16,,Offered,referral,9,Bootcamp,86132.0,85369.0,Group B,50+,False
+C0348,Amelia Smith,workforce analyst,recruiting,chicago,Midwest,Maria Gomez,2024-11-30,2024-12-03,,,Rejected,referral,12,Bootcamp,64858.0,,Group D,20-29,False
+C0229,Noah Smith,workforce analyst,people analytics,atlanta,South,Sarah Lee,2024-01-14,,,,Applied,referral,3,Bachelor's,56356.0,,Group C,50+,False
+C0056,Charlotte White,business analyst,people analytics,chicago,Midwest,Kevin Chen,2024-01-01,2024-01-21,,,Interviewed,linkedin,8,Associate,104062.0,,Group A,50+,False
+C0354,Ava Anderson,data analyst,operations,dallas,South,Maria Gomez,2024-09-24,2024-10-05,2024-10-15,,Offered,career fair,3,Associate,85810.0,88723.0,Group B,30-39,False
+C0298,Elijah Anderson,hr analyst,operations,boston,Northeast,Ashley Brown,2024-04-13,,,,Applied,company website,1,Bootcamp,51085.0,,Group D,30-39,False
+C0272,Liam Smith,talent coordinator,operations,atlanta,South,Maria Gomez,2024-01-17,2024-01-31,,,Interviewed,agency,12,Bachelor's,85466.0,,Group C,30-39,False
+C0080,Evelyn Thomas,workforce analyst,operations,boston,Northeast,Ashley Brown,2024-04-26,2024-05-12,2024-05-19,,Offered,company website,7,Bachelor's,108201.0,110631.0,Group B,50+,False
+C0330,Logan Smith,talent coordinator,recruiting,atlanta,South,Unknown,2024-12-22,2024-12-26,,,Interviewed,career fair,5,Bootcamp,80388.0,,Group C,50+,False
+C0117,Noah Taylor,hr analyst,hr,boston,Northeast,Sarah Lee,2024-02-14,2024-02-19,2024-02-25,2024-03-04,Hired,referral,9,Associate,107949.0,114695.0,Group D,30-39,False
+C0209,Noah Harris,hr analyst,people analytics,dallas,South,Ashley Brown,2024-06-10,,,,Applied,company website,4,Master's,105765.0,,Group B,40-49,False
+C0195,Ava Johnson,data analyst,hr,boston,Northeast,Maria Gomez,2024-02-21,2024-02-28,,,Interviewed,agency,3,Master's,55681.0,,Group D,50+,False
+C0338,Amelia Anderson,operations analyst,people analytics,chicago,Midwest,David Kim,2024-05-02,2024-05-15,,,Interviewed,company website,12,Master's,90645.0,,Group A,40-49,False
+C0185,Elijah Johnson,recruiter,operations,denver,West,Ashley Brown,2024-11-30,2024-12-10,2024-12-16,2024-12-18,Hired,linkedin,1,Bootcamp,98233.0,100601.0,Group B,50+,False
+C0219,Mason Thomas,hr analyst,hr,chicago,West,Ashley Brown,2024-03-13,2024-03-22,,,Rejected,referral,9,Associate,86936.0,,Group A,40-49,False
+C0040,Olivia Smith,data analyst,hr,chicago,West,Sarah Lee,2024-08-26,,,,Applied,company website,9,Master's,64284.0,,Group D,20-29,False
+C0169,Olivia Harris,talent coordinator,hr,chicago,West,John Patel,2024-08-10,2024-08-21,,,Interviewed,indeed,1,Associate,60958.0,,Group D,30-39,False
+C0263,Elijah White,data analyst,hr,dallas,South,Kevin Chen,2024-07-12,2024-07-27,,,Interviewed,referral,8,Associate,92160.0,,Group A,30-39,False
+C0076,James Martin,data analyst,recruiting,denver,West,John Patel,2024-04-29,2024-05-12,2024-05-16,2024-05-30,Hired,indeed,9,Master's,64152.0,68916.0,Group A,30-39,False
+C0077,Emma Anderson,hr analyst,hr,miami,South,John Patel,2024-05-01,2024-05-14,2024-05-16,2024-05-20,Hired,linkedin,5,Bachelor's,101772.0,101119.0,Group B,20-29,False
+C0043,Logan Brown,workforce analyst,hr,miami,South,Unknown,2024-05-05,2024-05-10,2024-05-16,2024-05-25,Hired,company website,5,Bootcamp,105817.0,104812.0,Group D,40-49,False
+C0034,Elijah Harris,operations analyst,people analytics,seattle,West,Unknown,2024-11-22,2024-12-03,,,Rejected,career fair,12,Bootcamp,66203.0,,Group D,40-49,False
+C0114,Liam Martin,hr analyst,people analytics,denver,West,Maria Gomez,2024-05-22,2024-06-01,2024-06-04,2024-06-06,Hired,career fair,5,Master's,92569.0,99622.0,Group C,50+,False
+C0376,Elijah Martin,operations analyst,hr,boston,Northeast,Ashley Brown,2024-04-09,2024-04-12,2024-04-15,2024-04-17,Hired,agency,11,Bootcamp,69037.0,71653.0,Group B,30-39,False
+C0149,Liam Taylor,data analyst,people analytics,boston,Northeast,John Patel,2024-10-21,2024-11-03,,,Interviewed,company website,3,Bachelor's,103463.0,,Group B,40-49,False
+C0295,Lucas Taylor,hr analyst,hr,atlanta,South,Maria Gomez,2024-02-28,2024-03-17,2024-03-26,2024-04-04,Hired,company website,12,Bachelor's,71641.0,70093.0,Group B,50+,False
+C0368,Logan Johnson,business analyst,operations,atlanta,South,David Kim,2024-12-28,,,,Applied,agency,1,Bachelor's,84328.0,,Group D,40-49,False
+C0016,Logan Harris,data analyst,recruiting,chicago,Midwest,Sarah Lee,2024-01-31,,,,Applied,indeed,6,Bootcamp,109142.0,,Group D,30-39,False
+C0079,Emma Smith,recruiting specialist,people analytics,seattle,West,David Kim,2024-03-16,2024-03-21,2024-03-25,,Offered,linkedin,5,Bootcamp,89865.0,89370.0,Group A,20-29,False
+C0318,Sophia Smith,talent coordinator,operations,chicago,Northeast,David Kim,2024-10-12,2024-10-23,2024-10-30,,Offered,linkedin,5,Associate,86723.0,82047.0,Group C,40-49,False
+C0001,Noah Smith,business analyst,hr,phoenix,West,John Patel,2024-04-21,,,,Applied,agency,0,Bachelor's,56140.0,,Group D,20-29,False
+C0020,Amelia White,operations analyst,recruiting,chicago,Midwest,Kevin Chen,2024-03-08,2024-03-22,,,Rejected,company website,8,Bachelor's,67380.0,,Group A,30-39,False
+C0400,Ethan Jackson,operations analyst,operations,miami,South,John Patel,2024-10-23,2024-10-31,2024-11-02,2024-11-14,Hired,linkedin,10,Associate,81009.0,80789.0,Group C,20-29,False
+C0281,Ava Smith,recruiting specialist,operations,chicago,Midwest,Unknown,2024-07-17,,,,Applied,linkedin,4,Associate,76714.0,,Group A,30-39,False
+C0278,Emma Johnson,operations analyst,people analytics,phoenix,West,David Kim,2024-02-28,2024-03-14,,,Rejected,company website,6,Master's,102180.0,,Group A,40-49,False
+C0078,Liam Brown,workforce analyst,recruiting,dallas,South,Kevin Chen,2024-12-03,2024-12-22,2024-12-28,2025-01-06,Hired,career fair,9,Bachelor's,52841.0,58381.0,Group D,30-39,False
+C0083,Isabella Johnson,talent coordinator,hr,boston,Northeast,John Patel,2024-08-07,2024-08-27,,,Interviewed,linkedin,9,Associate,64821.0,,Group A,40-49,False
+C0357,Olivia Brown,talent coordinator,people analytics,chicago,Midwest,Sarah Lee,2024-03-21,2024-03-24,,,Rejected,indeed,6,Associate,98784.0,,Group C,50+,False
+C0105,Elijah Jackson,recruiter,operations,phoenix,West,Maria Gomez,2024-09-12,,,,Applied,linkedin,1,Bootcamp,104833.0,,Group D,20-29,False
+C0026,Lucas Brown,recruiter,people analytics,chicago,Midwest,Kevin Chen,2024-04-26,,,,Applied,indeed,12,Bootcamp,107103.0,,Group C,40-49,False
+C0380,Ethan Thomas,recruiter,hr,miami,South,Sarah Lee,2024-06-06,2024-06-19,,,Rejected,referral,9,Master's,57657.0,,Group D,30-39,False
+C0173,Sophia Harris,data analyst,people analytics,phoenix,West,Kevin Chen,2024-06-04,2024-06-14,,,Rejected,referral,2,Bachelor's,91506.0,,Group D,50+,False
+C0367,Logan Johnson,recruiter,hr,atlanta,South,Kevin Chen,2024-12-30,2025-01-08,,,Interviewed,career fair,9,Bachelor's,108760.0,,Group B,50+,False
+C0267,Ava Jackson,recruiter,operations,phoenix,West,Unknown,2024-06-22,2024-06-28,,,Rejected,linkedin,12,Bootcamp,62489.0,,Group B,50+,False
+C0174,Lucas Brown,workforce analyst,people analytics,dallas,South,Kevin Chen,2024-12-25,2025-01-14,2025-01-17,,Offered,company website,12,Bootcamp,,70353.0,Group D,20-29,False
+C0371,Emma White,recruiting specialist,people analytics,chicago,Midwest,Ashley Brown,2024-11-03,2024-11-06,,,Interviewed,career fair,7,Bootcamp,55203.0,,Group D,50+,False
+C0125,Elijah White,talent coordinator,hr,denver,West,Sarah Lee,2024-03-09,2024-03-20,,,Interviewed,linkedin,1,Bootcamp,78241.0,,Group C,20-29,False
+C0363,Elijah Martin,recruiting specialist,operations,atlanta,South,Kevin Chen,2024-01-08,2024-01-19,2024-01-27,,Offered,career fair,0,Master's,76777.0,75423.0,Group B,30-39,False
+C0297,Emma Anderson,recruiter,hr,boston,Northeast,Ashley Brown,2024-10-25,2024-11-02,,,Rejected,career fair,9,Master's,59352.0,,Group B,50+,False
+C0273,Logan Johnson,talent coordinator,people analytics,phoenix,West,Ashley Brown,2024-12-16,2024-12-29,,,Interviewed,agency,6,Bachelor's,101649.0,,Group D,50+,False
+C0023,Liam Smith,operations analyst,hr,miami,South,John Patel,2024-12-19,2024-12-26,2025-01-05,,Offered,agency,1,Bootcamp,107875.0,103465.0,Group A,20-29,False
+C0047,Noah Taylor,operations analyst,recruiting,atlanta,South,John Patel,2024-04-26,2024-05-10,2024-05-14,2024-05-20,Hired,indeed,3,Associate,69414.0,64645.0,Group C,20-29,False
+C0285,Evelyn Harris,recruiter,operations,phoenix,West,David Kim,2024-09-19,2024-09-26,,,Rejected,agency,10,Associate,105801.0,,Group B,50+,False
+C0094,Mason White,data analyst,people analytics,phoenix,West,Unknown,2024-06-24,2024-06-29,2024-07-09,,Offered,company website,1,Master's,,108733.0,Group A,50+,False
+C0058,Mia Brown,business analyst,recruiting,seattle,West,Sarah Lee,2024-03-19,2024-04-06,,,Rejected,indeed,10,Bachelor's,104535.0,,Group D,20-29,False
+C0362,Ava Brown,data analyst,operations,phoenix,West,Unknown,2024-09-01,2024-09-08,,,Interviewed,indeed,11,Bachelor's,101106.0,,Group C,20-29,False
+C0025,Isabella Harris,workforce analyst,hr,phoenix,West,John Patel,2024-12-08,2024-12-18,,,Rejected,indeed,12,Bachelor's,76982.0,,Group B,40-49,False
+C0018,Ethan Smith,data analyst,people analytics,atlanta,South,Sarah Lee,2024-04-30,,,,Applied,company website,10,Master's,106480.0,,Group A,20-29,False
+C0132,Ethan Brown,recruiting specialist,operations,denver,West,David Kim,2024-10-12,2024-10-24,2024-10-29,2024-11-04,Hired,agency,3,Associate,68284.0,75918.0,Group D,30-39,False
+C0032,Amelia Taylor,talent coordinator,hr,chicago,Midwest,Sarah Lee,2024-04-09,2024-04-24,,,Rejected,indeed,10,Bachelor's,87727.0,,Group D,50+,False
+C0085,Emma Johnson,talent coordinator,people analytics,seattle,West,Unknown,2024-03-21,,,,Applied,referral,0,Associate,60196.0,,Group C,20-29,False
+C0290,Emma Martin,workforce analyst,hr,chicago,Midwest,Ashley Brown,2024-10-28,2024-11-09,2024-11-13,,Offered,referral,6,Bootcamp,64634.0,67247.0,Group B,40-49,False
+C0372,Mia Harris,business analyst,hr,chicago,Midwest,John Patel,2024-10-22,,,,Applied,indeed,0,Associate,93712.0,,Group A,30-39,False
+C0334,Ethan Smith,hr analyst,operations,dallas,South,Kevin Chen,2024-02-15,,,,Applied,indeed,5,Bachelor's,100514.0,,Group D,30-39,False
+C0154,Ethan Anderson,data analyst,hr,phoenix,West,David Kim,2024-05-02,2024-05-22,2024-05-29,2024-06-12,Hired,linkedin,6,Bootcamp,109973.0,109610.0,Group B,30-39,False
+C0247,Sophia Thomas,recruiter,hr,denver,West,John Patel,2024-05-30,2024-06-16,,,Rejected,agency,4,Bootcamp,88375.0,,Group C,40-49,False
+C0205,Noah Harris,data analyst,hr,phoenix,West,Ashley Brown,2024-06-08,2024-06-21,,,Rejected,linkedin,12,Bachelor's,105367.0,,Group D,40-49,False
+C0211,Ethan Jackson,recruiter,operations,phoenix,West,Unknown,2024-06-04,2024-06-08,2024-06-13,,Offered,referral,12,Bachelor's,94961.0,95331.0,Group A,30-39,False
+C0006,Mason Anderson,recruiter,hr,denver,West,John Patel,2024-10-14,2024-11-03,2024-11-09,,Offered,agency,2,Bootcamp,66162.0,73401.0,Group B,40-49,False
+C0046,Mason Taylor,business analyst,operations,boston,Northeast,Ashley Brown,2024-05-08,2024-05-18,,,Interviewed,company website,4,Associate,70094.0,,Group C,50+,False
+C0282,Logan Jackson,workforce analyst,operations,chicago,Midwest,Kevin Chen,2024-02-07,,,,Applied,agency,11,Bachelor's,105590.0,,Group A,20-29,False
+C0266,Isabella White,recruiter,recruiting,phoenix,West,Sarah Lee,2024-03-25,2024-04-12,,,Interviewed,referral,0,Associate,108777.0,,Group C,20-29,False
+C0017,Sophia Jackson,data analyst,people analytics,miami,South,Kevin Chen,2024-01-30,2024-02-19,2024-02-21,,Offered,referral,4,Bootcamp,64267.0,71521.0,Group B,30-39,False
+C0389,Harper Smith,recruiter,people analytics,dallas,South,Maria Gomez,2024-03-06,2024-03-25,2024-03-28,,Offered,career fair,9,Master's,87662.0,89308.0,Group C,40-49,False
+C0249,Ava Taylor,operations analyst,people analytics,boston,Northeast,John Patel,2024-03-31,2024-04-13,,,Rejected,referral,5,Master's,91355.0,,Group A,50+,False
+C0303,Charlotte Harris,recruiting specialist,hr,denver,West,Ashley Brown,2024-12-03,2024-12-09,2024-12-14,,Offered,company website,11,Associate,59048.0,61365.0,Group C,50+,False
+C0004,Olivia Smith,talent coordinator,operations,dallas,South,John Patel,2024-04-17,2024-04-28,,,Interviewed,linkedin,5,Bootcamp,73283.0,,Group C,30-39,False
+C0019,Mason Johnson,talent coordinator,recruiting,dallas,South,Kevin Chen,2024-06-09,2024-06-19,2024-06-25,2024-07-03,Hired,agency,10,Associate,96936.0,94080.0,Group C,30-39,False
+C0394,Olivia Martin,data analyst,people analytics,atlanta,South,Maria Gomez,2024-05-24,2024-05-27,,,Interviewed,linkedin,1,Bachelor's,106442.0,,Group A,40-49,False
+C0061,Evelyn Harris,workforce analyst,people analytics,denver,West,John Patel,2024-08-30,2024-09-14,,,Interviewed,agency,0,Bootcamp,70852.0,,Group B,50+,False
+C0204,Liam White,operations analyst,people analytics,atlanta,South,John Patel,2024-06-12,2024-06-23,2024-06-26,2024-07-07,Hired,linkedin,3,Bootcamp,77279.0,78387.0,Group B,40-49,False
+C0155,Mason White,operations analyst,operations,miami,South,Maria Gomez,2024-06-12,2024-06-21,,,Rejected,company website,12,Bootcamp,105032.0,,Group A,50+,False
+C0064,Harper Harris,data analyst,recruiting,phoenix,West,David Kim,2024-11-20,2024-11-26,,,Rejected,agency,1,Master's,99831.0,,Group A,50+,False
+C0111,Lucas Johnson,workforce analyst,recruiting,seattle,West,Ashley Brown,2024-05-31,2024-06-12,2024-06-21,,Offered,indeed,5,Associate,93314.0,98187.0,Group A,20-29,False
+C0312,Mia Anderson,talent coordinator,hr,phoenix,West,John Patel,2024-09-09,2024-09-12,,,Interviewed,company website,10,Bachelor's,93478.0,,Group A,20-29,False
+C0313,Evelyn Smith,recruiting specialist,operations,denver,West,Kevin Chen,2024-10-22,2024-10-29,,,Rejected,company website,6,Bootcamp,64555.0,,Group B,40-49,False
+C0347,Lucas Thomas,talent coordinator,hr,miami,South,Maria Gomez,2024-03-29,2024-04-16,2024-04-19,2024-04-30,Hired,linkedin,12,Master's,81623.0,87145.0,Group A,40-49,False
+C0383,Ava Taylor,data analyst,people analytics,seattle,West,David Kim,2024-01-24,,,,Applied,company website,5,Associate,80597.0,,Group A,20-29,False
+C0027,Mia Smith,talent coordinator,people analytics,denver,West,Maria Gomez,2024-10-01,2024-10-14,,,Rejected,linkedin,10,Associate,105290.0,,Group C,50+,False
+C0008,Mason Martin,recruiting specialist,operations,chicago,Midwest,David Kim,2024-03-21,,,,Applied,agency,4,Associate,78492.0,,Group C,20-29,False
+C0200,Amelia Johnson,data analyst,hr,chicago,West,Kevin Chen,2024-05-02,2024-05-06,2024-05-11,2024-05-14,Hired,company website,11,Bachelor's,105474.0,107592.0,Group C,50+,False
+C0392,Logan Brown,business analyst,people analytics,dallas,South,Ashley Brown,2024-02-01,2024-02-06,2024-02-11,2024-02-15,Hired,linkedin,10,Bootcamp,93264.0,97779.0,Group C,50+,False
+C0109,Logan Smith,business analyst,hr,chicago,Midwest,John Patel,2024-11-27,2024-12-06,,,Interviewed,linkedin,4,Associate,52399.0,,Group D,50+,False
+C0102,Noah Anderson,recruiter,hr,miami,South,Kevin Chen,2024-06-27,,,,Applied,company website,7,Bootcamp,107975.0,,Group A,30-39,False
+C0359,Ethan Jackson,hr analyst,recruiting,seattle,West,Ashley Brown,2024-08-06,2024-08-18,2024-08-25,2024-09-03,Hired,agency,9,Master's,60010.0,63893.0,Group D,30-39,False
+C0030,Ethan Jackson,business analyst,hr,phoenix,West,Kevin Chen,2024-01-01,2024-01-13,,,Rejected,agency,8,Master's,104639.0,,Group C,50+,False
+C0141,Lucas Thomas,talent coordinator,recruiting,dallas,South,Kevin Chen,2024-04-23,,,,Applied,referral,5,Associate,90280.0,,Group A,40-49,False
+C0393,Emma Brown,hr analyst,people analytics,miami,South,Kevin Chen,2024-12-13,2024-12-25,2025-01-02,2025-01-15,Hired,company website,4,Master's,87373.0,88013.0,Group B,40-49,False
+C0119,Liam Johnson,hr analyst,operations,atlanta,South,John Patel,2024-04-10,2024-04-30,,,Rejected,referral,1,Master's,66423.0,,Group C,40-49,False
+C0115,Sophia White,workforce analyst,recruiting,miami,South,Maria Gomez,2024-02-07,2024-02-24,2024-02-28,,Offered,agency,1,Associate,58895.0,65582.0,Group D,30-39,False
+C0299,Elijah Harris,workforce analyst,hr,chicago,South,John Patel,2024-03-07,2024-03-27,,,Rejected,career fair,7,Bachelor's,93213.0,,Group A,20-29,False
+C0269,Charlotte Martin,recruiting specialist,hr,atlanta,South,David Kim,2024-05-07,,,,Applied,indeed,9,Associate,95384.0,,Group D,50+,False
+C0142,Mia Brown,recruiting specialist,hr,boston,Northeast,David Kim,2024-11-01,2024-11-06,,,Interviewed,company website,10,Bootcamp,99462.0,,Group B,30-39,False
+C0156,Isabella Thomas,workforce analyst,recruiting,phoenix,West,David Kim,2024-04-27,,,,Applied,indeed,3,Bootcamp,71618.0,,Group C,30-39,False
+C0374,Liam Johnson,business analyst,operations,denver,West,Kevin Chen,2024-12-21,2025-01-01,2025-01-08,2025-01-18,Hired,linkedin,2,Bachelor's,57996.0,59775.0,Group C,50+,False
+C0311,Olivia Harris,hr analyst,people analytics,denver,West,Maria Gomez,2024-04-12,2024-04-22,,,Rejected,indeed,7,Associate,98307.0,,Group B,30-39,False
+C0212,Ava Johnson,data analyst,operations,chicago,West,Ashley Brown,2024-08-19,2024-09-08,2024-09-18,2024-09-23,Hired,linkedin,6,Associate,106007.0,102558.0,Group B,20-29,False
+C0153,Logan Thomas,recruiter,hr,chicago,Midwest,Maria Gomez,2024-10-27,2024-11-16,2024-11-21,2024-11-30,Hired,career fair,12,Bachelor's,99918.0,98340.0,Group A,30-39,False
+C0291,Elijah Harris,recruiter,people analytics,denver,West,Ashley Brown,2024-10-16,2024-10-23,2024-11-01,2024-11-08,Hired,linkedin,2,Master's,61740.0,57402.0,Group B,50+,False
+C0110,Amelia Thomas,data analyst,operations,miami,South,Sarah Lee,2024-09-11,2024-09-29,2024-10-06,,Offered,referral,5,Bootcamp,62243.0,65750.0,Group D,50+,False
+C0181,Isabella White,hr analyst,operations,dallas,South,David Kim,2024-12-21,2024-12-28,,,Interviewed,indeed,2,Master's,74464.0,,Group C,20-29,False
+C0194,Ava White,recruiter,hr,seattle,West,Sarah Lee,2024-07-14,2024-07-21,,,Rejected,agency,4,Bachelor's,58986.0,,Group C,40-49,False
+C0158,Ava Harris,recruiting specialist,hr,chicago,Midwest,Ashley Brown,2024-11-18,2024-11-28,,,Rejected,linkedin,6,Bachelor's,59010.0,,Group A,20-29,False
+C0182,Elijah Jackson,workforce analyst,hr,seattle,West,Kevin Chen,2024-04-05,2024-04-18,2024-04-27,,Offered,indeed,4,Master's,59194.0,64342.0,Group B,50+,False
+C0084,Evelyn Smith,business analyst,recruiting,atlanta,South,Maria Gomez,2024-03-14,2024-03-29,2024-04-01,2024-04-05,Hired,agency,2,Associate,107007.0,114147.0,Group C,20-29,False
+C0178,Liam Johnson,data analyst,operations,dallas,South,David Kim,2024-08-06,2024-08-23,,,Rejected,indeed,5,Master's,86690.0,,Group B,30-39,False
+C0166,Mason Jackson,hr analyst,people analytics,dallas,South,Ashley Brown,2024-12-30,2025-01-06,2025-01-14,2025-01-21,Hired,referral,2,Bachelor's,74903.0,75812.0,Group A,40-49,False
+C0075,Logan Taylor,operations analyst,recruiting,denver,West,Ashley Brown,2024-08-20,2024-08-25,,,Interviewed,agency,1,Bootcamp,105576.0,,Group C,30-39,False
+C0210,Mason Thomas,operations analyst,people analytics,miami,South,Unknown,2024-08-18,2024-09-04,,,Rejected,linkedin,1,Master's,60772.0,,Group A,30-39,False
+C0120,Lucas Brown,business analyst,recruiting,atlanta,South,Ashley Brown,2024-11-24,,,,Applied,company website,1,Associate,52979.0,,Group A,20-29,False
+C0223,Mia Martin,hr analyst,people analytics,miami,South,David Kim,2024-01-17,2024-01-25,,,Interviewed,agency,12,Master's,87190.0,,Group A,50+,False
+C0250,Liam Smith,recruiting specialist,operations,chicago,West,John Patel,2024-11-20,2024-12-06,2024-12-14,2024-12-22,Hired,company website,9,Bootcamp,78423.0,81244.0,Group A,30-39,False
+C0239,Elijah Martin,data analyst,hr,phoenix,West,John Patel,2024-05-20,2024-06-03,,,Interviewed,linkedin,11,Bootcamp,63048.0,,Group A,40-49,False
+C0333,Evelyn Harris,recruiter,operations,boston,Northeast,David Kim,2024-08-10,,,,Applied,referral,3,Bachelor's,91478.0,,Group B,20-29,False
+C0378,Evelyn Thomas,data analyst,recruiting,chicago,West,Maria Gomez,2024-06-22,2024-07-10,2024-07-19,2024-08-02,Hired,career fair,5,Bachelor's,104645.0,100227.0,Group B,30-39,False
+C0351,Evelyn Jackson,business analyst,recruiting,seattle,West,Ashley Brown,2024-09-06,2024-09-21,2024-09-26,2024-10-06,Hired,career fair,8,Master's,62983.0,68075.0,Group B,50+,False
+C0379,Ava White,hr analyst,people analytics,denver,West,Kevin Chen,2024-01-10,2024-01-19,,,Rejected,career fair,8,Bachelor's,85119.0,,Group C,40-49,False
+C0326,Ava Thomas,business analyst,people analytics,chicago,Midwest,David Kim,2024-05-29,2024-06-08,,,Rejected,career fair,12,Bootcamp,78209.0,,Group C,20-29,False
+C0339,Olivia Harris,workforce analyst,hr,boston,Northeast,Ashley Brown,2024-09-24,2024-09-29,2024-10-01,2024-10-05,Hired,indeed,1,Associate,56308.0,54234.0,Group D,40-49,False
+C0037,Emma Martin,workforce analyst,people analytics,chicago,Midwest,Maria Gomez,2024-08-11,2024-08-29,2024-08-31,2024-09-08,Hired,referral,3,Bootcamp,67887.0,68394.0,Group B,50+,False
+C0140,Sophia Brown,recruiting specialist,operations,phoenix,West,Sarah Lee,2024-10-20,2024-10-23,,,Interviewed,referral,4,Bootcamp,88172.0,,Group C,40-49,False
+C0352,Elijah Taylor,talent coordinator,recruiting,miami,South,Kevin Chen,2024-06-27,2024-07-06,2024-07-13,2024-07-20,Hired,referral,6,Bachelor's,73938.0,78668.0,Group A,50+,False
+C0177,Ava Thomas,business analyst,operations,boston,Northeast,John Patel,2024-08-19,2024-09-01,2024-09-04,,Offered,company website,11,Bootcamp,95663.0,95582.0,Group A,50+,False
+C0226,Harper Jackson,operations analyst,people analytics,dallas,South,Kevin Chen,2024-01-18,2024-01-30,2024-02-01,2024-02-08,Hired,company website,1,Master's,102376.0,101654.0,Group B,50+,False
+C0302,James Thomas,workforce analyst,operations,dallas,South,John Patel,2024-11-09,2024-11-20,2024-11-28,2024-12-12,Hired,career fair,9,Associate,73962.0,72299.0,Group C,50+,False
+C0060,Charlotte Thomas,business analyst,recruiting,miami,South,David Kim,2024-06-25,2024-07-08,,,Rejected,referral,8,Bootcamp,81741.0,,Group B,50+,False
+C0112,Charlotte Brown,recruiting specialist,operations,boston,Northeast,Sarah Lee,2024-01-30,2024-02-04,,,Rejected,agency,10,Associate,101870.0,,Group D,40-49,False
+C0332,Logan Taylor,data analyst,hr,boston,Northeast,David Kim,2024-06-14,2024-06-22,2024-06-24,,Offered,linkedin,10,Master's,70454.0,77655.0,Group D,50+,False
+C0199,Lucas Taylor,data analyst,recruiting,seattle,West,Ashley Brown,2024-10-01,2024-10-21,2024-10-25,2024-10-31,Hired,referral,1,Bootcamp,91978.0,88347.0,Group D,50+,False
+C0007,Charlotte Martin,workforce analyst,operations,phoenix,West,John Patel,2024-12-14,2024-12-30,2025-01-02,,Offered,company website,10,Bachelor's,60484.0,61788.0,Group A,30-39,False
+C0306,Sophia White,recruiting specialist,recruiting,phoenix,West,David Kim,2024-07-03,2024-07-13,,,Interviewed,company website,10,Bachelor's,52363.0,,Group B,30-39,False
+C0292,Mia White,talent coordinator,recruiting,miami,South,Maria Gomez,2024-01-24,,,,Applied,indeed,7,Master's,79795.0,,Group C,50+,False
+C0159,Olivia Brown,data analyst,hr,boston,Northeast,Maria Gomez,2024-10-09,2024-10-25,2024-10-27,2024-10-29,Hired,linkedin,0,Bootcamp,84879.0,88552.0,Group D,20-29,False
+C0151,Elijah Thomas,workforce analyst,people analytics,atlanta,South,Maria Gomez,2024-12-28,,,,Applied,career fair,4,Bootcamp,106199.0,,Group B,30-39,False
+C0011,Olivia White,recruiter,hr,atlanta,South,David Kim,2024-12-19,2024-12-28,,,Rejected,career fair,3,Master's,85343.0,,Group C,50+,False
+C0221,James Brown,data analyst,hr,denver,West,Sarah Lee,2024-12-26,,,,Applied,linkedin,1,Master's,74483.0,,Group A,40-49,False
+C0104,Ava Brown,data analyst,operations,boston,Northeast,David Kim,2024-05-11,2024-05-20,2024-05-24,2024-06-03,Hired,indeed,1,Bootcamp,51245.0,58160.0,Group D,20-29,False
+C0082,Charlotte Johnson,operations analyst,hr,chicago,Midwest,Ashley Brown,2024-08-04,2024-08-08,2024-08-14,2024-08-25,Hired,company website,10,Bachelor's,99170.0,99289.0,Group D,40-49,False
+C0391,Charlotte Martin,operations analyst,hr,atlanta,South,David Kim,2024-02-19,,,,Applied,agency,5,Bootcamp,86378.0,,Group A,50+,False
+C0366,James Anderson,recruiting specialist,people analytics,miami,South,Maria Gomez,2024-11-26,,,,Applied,career fair,7,Associate,104387.0,,Group A,30-39,False
+C0168,Elijah Jackson,recruiter,recruiting,dallas,South,Maria Gomez,2024-07-17,,,,Applied,company website,4,Associate,77119.0,,Group D,20-29,False
+C0395,Mia Jackson,workforce analyst,operations,seattle,West,Kevin Chen,2024-10-11,2024-10-26,2024-11-02,,Offered,career fair,2,Master's,62335.0,64170.0,Group B,50+,False
+C0238,Olivia Taylor,recruiting specialist,hr,seattle,West,David Kim,2024-12-29,2025-01-17,2025-01-25,2025-01-29,Hired,career fair,1,Associate,70389.0,78176.0,Group A,30-39,False
+C0245,Mason Thomas,hr analyst,recruiting,boston,Northeast,Maria Gomez,2024-10-19,2024-10-28,,,Rejected,referral,9,Bootcamp,96404.0,,Group D,20-29,False
+C0397,Charlotte White,workforce analyst,hr,boston,Northeast,Ashley Brown,2024-08-05,2024-08-08,2024-08-17,2024-08-30,Hired,career fair,3,Bootcamp,62176.0,61054.0,Group D,40-49,False
+C0090,Charlotte Johnson,talent coordinator,people analytics,seattle,West,Ashley Brown,2024-03-27,2024-04-01,,,Interviewed,linkedin,5,Associate,101060.0,,Group C,30-39,False
+C0224,Ethan Martin,talent coordinator,recruiting,boston,Northeast,John Patel,2024-02-15,2024-02-28,2024-03-08,2024-03-10,Hired,referral,2,Master's,91693.0,91038.0,Group C,40-49,False
+C0164,Emma Taylor,hr analyst,people analytics,chicago,South,Maria Gomez,2024-03-12,2024-03-17,2024-03-27,2024-04-09,Hired,indeed,12,Bootcamp,98479.0,99145.0,Group C,50+,False
+C0196,Noah Martin,workforce analyst,operations,seattle,West,Maria Gomez,2024-01-14,2024-01-26,,,Interviewed,indeed,12,Bachelor's,95251.0,,Group B,40-49,False
+C0148,Ava Anderson,talent coordinator,recruiting,chicago,Midwest,David Kim,2024-10-31,2024-11-04,2024-11-13,2024-11-24,Hired,career fair,1,Bachelor's,56612.0,62622.0,Group B,30-39,False
+C0003,Mason Johnson,operations analyst,operations,miami,South,Sarah Lee,2024-11-17,2024-12-01,2024-12-06,,Offered,agency,8,Bachelor's,69213.0,75756.0,Group D,20-29,False
+C0093,Liam Thomas,recruiter,operations,boston,Northeast,Kevin Chen,2024-09-16,,,,Applied,linkedin,9,Associate,88933.0,,Group A,20-29,False
+C0070,Amelia White,data analyst,operations,atlanta,South,Sarah Lee,2024-10-03,2024-10-17,,,Interviewed,referral,2,Bootcamp,101544.0,,Group B,30-39,False
+C0228,Sophia Martin,workforce analyst,hr,chicago,Midwest,Sarah Lee,2024-06-01,2024-06-11,,,Interviewed,referral,10,Master's,68449.0,,Group D,40-49,False
+C0124,Mia Brown,operations analyst,operations,phoenix,West,John Patel,2024-02-16,2024-03-02,,,Rejected,career fair,7,Bootcamp,51518.0,,Group D,40-49,False
+C0097,Amelia Jackson,hr analyst,recruiting,miami,South,Ashley Brown,2024-08-04,2024-08-23,2024-08-30,2024-09-01,Hired,career fair,10,Associate,93939.0,94879.0,Group B,20-29,False
+C0144,Noah Taylor,recruiting specialist,recruiting,boston,Northeast,Sarah Lee,2024-12-10,,,,Applied,career fair,8,Bootcamp,80302.0,,Group D,20-29,False
+C0322,Olivia Taylor,data analyst,people analytics,dallas,South,Sarah Lee,2024-09-25,2024-09-30,,,Rejected,linkedin,12,Bootcamp,76018.0,,Group A,20-29,False
+C0390,Noah Thomas,recruiter,operations,boston,Northeast,Kevin Chen,2024-06-23,2024-07-02,2024-07-10,,Offered,company website,6,Master's,54329.0,62179.0,Group B,50+,False
+C0098,Amelia Brown,talent coordinator,operations,boston,Northeast,John Patel,2024-09-16,2024-10-06,,,Rejected,indeed,12,Master's,56628.0,,Group A,40-49,False
+C0353,Emma Anderson,hr analyst,operations,chicago,Northeast,Ashley Brown,2024-02-13,2024-02-19,2024-02-21,,Offered,indeed,2,Master's,99658.0,98640.0,Group B,40-49,False
+C0069,Liam Martin,recruiting specialist,operations,phoenix,West,Ashley Brown,2024-11-17,2024-11-21,,,Interviewed,referral,10,Master's,56367.0,,Group C,30-39,False
+C0024,Isabella Martin,hr analyst,people analytics,atlanta,South,Sarah Lee,2024-12-07,2024-12-13,,,Interviewed,referral,10,Bachelor's,66353.0,,Group C,30-39,False
+C0038,Mason Brown,recruiting specialist,hr,chicago,Midwest,Kevin Chen,2024-08-24,2024-09-01,2024-09-03,2024-09-09,Hired,company website,2,Bachelor's,106809.0,108020.0,Group A,50+,False
+C0145,Amelia Smith,workforce analyst,operations,chicago,Midwest,David Kim,2024-10-04,2024-10-08,2024-10-11,2024-10-20,Hired,indeed,11,Bachelor's,54178.0,49697.0,Group D,40-49,False
+C0123,Isabella Harris,recruiter,operations,phoenix,West,Kevin Chen,2024-07-15,2024-07-31,,,Interviewed,linkedin,0,Master's,69019.0,,Group B,20-29,False
+C0230,James Brown,business analyst,recruiting,boston,Northeast,Sarah Lee,2024-10-05,2024-10-20,2024-10-24,2024-10-31,Hired,referral,1,Bootcamp,92065.0,93314.0,Group D,40-49,False
+C0203,Harper Martin,hr analyst,operations,atlanta,South,Maria Gomez,2024-01-07,2024-01-17,,,Rejected,linkedin,0,Bachelor's,106275.0,,Group B,20-29,False
+C0183,Liam Thomas,data analyst,people analytics,atlanta,South,John Patel,2024-08-15,2024-09-02,,,Rejected,career fair,6,Bootcamp,96539.0,,Group D,50+,False
+C0343,Evelyn Harris,workforce analyst,recruiting,denver,West,David Kim,2024-10-08,2024-10-23,2024-11-02,2024-11-09,Hired,career fair,12,Bootcamp,61822.0,67595.0,Group A,30-39,False
+C0246,Ethan Taylor,recruiting specialist,operations,miami,South,John Patel,2024-05-12,2024-06-01,,,Rejected,agency,7,Master's,58384.0,,Group C,20-29,False
+C0251,Mason Smith,data analyst,hr,denver,West,Sarah Lee,2024-05-07,2024-05-17,2024-05-24,2024-05-30,Hired,referral,10,Master's,98077.0,95189.0,Group A,20-29,False
+C0336,Evelyn Thomas,recruiting specialist,hr,chicago,Midwest,David Kim,2024-08-12,2024-09-01,,,Interviewed,career fair,7,Master's,,,Group C,20-29,False
+C0126,Isabella Jackson,operations analyst,recruiting,seattle,West,Sarah Lee,2024-08-18,2024-09-07,2024-09-13,2024-09-24,Hired,company website,6,Associate,83046.0,89193.0,Group C,20-29,False
+C0147,Sophia Harris,workforce analyst,hr,chicago,West,Sarah Lee,2024-08-23,2024-09-06,,,Rejected,linkedin,3,Bootcamp,66220.0,,Group D,50+,False
+C0325,Evelyn Anderson,data analyst,people analytics,phoenix,West,Sarah Lee,2024-01-01,2024-01-20,,,Interviewed,career fair,4,Bootcamp,50691.0,,Group C,30-39,False
+C0087,Amelia Smith,talent coordinator,people analytics,chicago,Midwest,Sarah Lee,2024-03-02,2024-03-05,,,Interviewed,indeed,4,Master's,71503.0,,Group B,40-49,False
+C0355,Ava Smith,workforce analyst,recruiting,miami,South,John Patel,2024-02-04,2024-02-19,,,Interviewed,linkedin,10,Associate,50546.0,,Group A,50+,False
+C0220,Harper Harris,business analyst,hr,boston,Northeast,Sarah Lee,2024-11-10,,,,Applied,linkedin,0,Master's,71740.0,,Group A,50+,False
+C0235,Ava Brown,recruiter,recruiting,dallas,South,Maria Gomez,2024-10-19,2024-11-06,,,Rejected,company website,10,Bootcamp,81823.0,,Group C,50+,False
+C0356,Lucas Thomas,recruiter,recruiting,miami,South,David Kim,2024-11-01,2024-11-21,,,Interviewed,career fair,7,Bootcamp,106804.0,,Group A,40-49,False
+C0361,Noah Brown,operations analyst,hr,chicago,Midwest,Maria Gomez,2024-04-06,2024-04-12,,,Rejected,career fair,2,Associate,101059.0,,Group D,40-49,False
+C0276,Liam Martin,business analyst,people analytics,denver,West,Sarah Lee,2024-03-22,2024-04-07,,,Interviewed,agency,12,Master's,83104.0,,Group B,20-29,False
+C0321,Lucas Martin,workforce analyst,operations,boston,Northeast,Maria Gomez,2024-01-12,2024-01-19,2024-01-24,2024-02-05,Hired,agency,2,Bootcamp,105981.0,105103.0,Group D,30-39,False
+C0184,Sophia Johnson,data analyst,hr,miami,South,Sarah Lee,2024-09-10,2024-09-30,,,Interviewed,referral,9,Associate,98661.0,,Group B,50+,False
+C0275,Sophia Brown,recruiter,people analytics,chicago,Midwest,Kevin Chen,2024-08-26,2024-09-02,2024-09-04,2024-09-08,Hired,referral,0,Master's,71663.0,71948.0,Group B,40-49,False
+C0328,Mia Harris,business analyst,operations,miami,South,Kevin Chen,2024-08-21,2024-09-07,,,Rejected,indeed,1,Master's,91739.0,,Group B,40-49,False
+C0288,Isabella Thomas,workforce analyst,hr,chicago,Midwest,Maria Gomez,2024-06-18,2024-07-06,2024-07-15,2024-07-24,Hired,indeed,2,Bootcamp,94536.0,95413.0,Group C,40-49,False
+C0300,Emma Jackson,workforce analyst,operations,chicago,Midwest,David Kim,2024-12-22,2024-12-28,2025-01-05,,Offered,company website,9,Bootcamp,102731.0,99924.0,Group D,40-49,False
+C0130,Harper Anderson,talent coordinator,recruiting,boston,Northeast,John Patel,2024-12-24,2024-12-30,2025-01-04,2025-01-06,Hired,company website,0,Bootcamp,87523.0,89748.0,Group B,30-39,False
+C0039,Ethan Taylor,recruiting specialist,operations,denver,West,Kevin Chen,2024-10-03,2024-10-07,2024-10-14,2024-10-19,Hired,referral,7,Bootcamp,51270.0,56921.0,Group C,20-29,False
+C0012,Amelia Jackson,operations analyst,people analytics,boston,Northeast,Sarah Lee,2024-01-04,2024-01-09,,,Interviewed,indeed,9,Associate,64432.0,,Group A,30-39,False
+C0287,Harper Thomas,operations analyst,hr,phoenix,West,Sarah Lee,2024-11-11,2024-11-23,2024-11-27,2024-12-08,Hired,referral,7,Master's,71518.0,75805.0,Group C,50+,False
+C0186,Lucas Thomas,recruiter,people analytics,dallas,South,John Patel,2024-04-15,2024-04-24,,,Rejected,indeed,9,Associate,59124.0,,Group D,30-39,False
+C0256,Noah White,talent coordinator,hr,miami,South,Ashley Brown,2024-09-11,2024-09-20,,,Interviewed,indeed,0,Bootcamp,85922.0,,Group C,30-39,False
+C0113,Mason Thomas,hr analyst,recruiting,atlanta,South,Ashley Brown,2024-11-26,2024-12-10,2024-12-17,2024-12-25,Hired,agency,3,Bachelor's,101020.0,105313.0,Group B,20-29,False
+C0180,Olivia Martin,recruiter,hr,denver,West,Maria Gomez,2024-11-08,2024-11-23,2024-11-26,,Offered,indeed,9,Associate,75469.0,76169.0,Group D,40-49,False
+C0259,Ethan Jackson,recruiter,recruiting,chicago,Midwest,Sarah Lee,2024-05-17,2024-05-22,2024-05-29,2024-06-05,Hired,indeed,7,Master's,90750.0,88746.0,Group C,40-49,False
+C0308,Isabella Thomas,business analyst,hr,phoenix,West,Kevin Chen,2024-10-13,2024-10-18,2024-10-28,2024-11-03,Hired,career fair,8,Associate,56977.0,57547.0,Group B,50+,False
+C0286,Sophia Brown,talent coordinator,operations,chicago,West,Sarah Lee,2024-02-04,2024-02-15,2024-02-18,2024-02-23,Hired,indeed,4,Bachelor's,94019.0,100907.0,Group D,20-29,False
+C0396,Ava Anderson,hr analyst,hr,chicago,Midwest,Sarah Lee,2024-11-24,,,,Applied,agency,1,Bootcamp,58992.0,,Group D,30-39,False
+C0118,Harper Harris,data analyst,people analytics,dallas,South,John Patel,2024-10-09,2024-10-17,2024-10-21,2024-10-29,Hired,referral,2,Bootcamp,107537.0,110775.0,Group D,40-49,False
+C0388,Logan White,talent coordinator,hr,atlanta,South,Ashley Brown,2024-06-15,2024-07-02,,,Rejected,referral,12,Bootcamp,106412.0,,Group B,40-49,False
+C0399,Elijah Johnson,recruiter,hr,boston,Northeast,David Kim,2024-01-06,2024-01-24,2024-02-02,2024-02-12,Hired,agency,5,Bachelor's,85063.0,87750.0,Group C,20-29,False
+C0305,Olivia Johnson,business analyst,hr,denver,West,Sarah Lee,2024-01-30,,,,Applied,company website,11,Bootcamp,89155.0,,Group D,40-49,False
+C0234,James Brown,business analyst,operations,dallas,South,Sarah Lee,2024-12-24,2025-01-12,2025-01-20,2025-01-23,Hired,career fair,0,Associate,101547.0,103337.0,Group C,50+,False
+C0382,Logan Harris,data analyst,people analytics,atlanta,South,John Patel,2024-02-20,2024-03-10,,,Rejected,referral,12,Associate,107134.0,,Group C,30-39,False
+C0262,Ethan Smith,talent coordinator,operations,chicago,South,Kevin Chen,2024-10-12,2024-10-16,2024-10-18,2024-10-30,Hired,agency,2,Bootcamp,104986.0,102557.0,Group C,50+,False
+C0165,Liam Johnson,workforce analyst,hr,dallas,South,Maria Gomez,2024-08-18,2024-09-05,2024-09-10,2024-09-17,Hired,company website,10,Bootcamp,67912.0,71972.0,Group C,20-29,False
+C0365,Evelyn Harris,data analyst,recruiting,boston,Northeast,Kevin Chen,2024-09-21,2024-09-25,,,Rejected,linkedin,8,Master's,75388.0,,Group D,20-29,False
+C0137,Liam Johnson,talent coordinator,recruiting,atlanta,South,Kevin Chen,2024-05-28,2024-06-01,,,Rejected,indeed,2,Bachelor's,99086.0,,Group D,50+,False
+C0198,Ethan Brown,workforce analyst,people analytics,denver,West,Ashley Brown,2024-01-08,,,,Applied,agency,9,Bootcamp,54425.0,,Group A,20-29,False
+C0233,Elijah Martin,hr analyst,recruiting,boston,Northeast,John Patel,2024-12-15,2024-12-31,,,Rejected,indeed,6,Master's,55135.0,,Group B,20-29,False
+C0116,Logan Johnson,operations analyst,operations,dallas,South,Ashley Brown,2024-09-17,2024-09-27,,,Interviewed,company website,12,Associate,73690.0,,Group B,30-39,False
+C0121,Lucas Taylor,workforce analyst,recruiting,boston,Northeast,David Kim,2024-12-16,2024-12-31,,,Interviewed,company website,12,Associate,102910.0,,Group D,30-39,False
+C0225,James Taylor,recruiter,operations,miami,South,Sarah Lee,2024-07-30,,,,Applied,agency,2,Bootcamp,107969.0,,Group D,50+,False
+C0341,Harper Johnson,recruiting specialist,recruiting,denver,West,Ashley Brown,2024-09-27,2024-10-01,,,Rejected,agency,9,Bootcamp,67420.0,,Group C,20-29,False
+C0284,Evelyn Taylor,hr analyst,people analytics,miami,South,David Kim,2024-01-03,2024-01-18,,,Interviewed,indeed,1,Associate,52737.0,,Group A,30-39,False
+C0128,Ava Thomas,recruiting specialist,people analytics,atlanta,South,Ashley Brown,2024-06-02,,,,Applied,company website,9,Associate,98452.0,,Group B,50+,False
+C0108,Mia Johnson,operations analyst,hr,chicago,Midwest,Maria Gomez,2024-03-10,2024-03-15,,,Interviewed,company website,10,Master's,61945.0,,Group D,50+,False
+C0315,Emma Smith,data analyst,people analytics,dallas,South,Maria Gomez,2024-08-29,2024-09-11,2024-09-18,2024-09-22,Hired,referral,3,Associate,67655.0,70826.0,Group B,40-49,False
+C0134,Mason Thomas,hr analyst,operations,chicago,Midwest,Maria Gomez,2024-10-02,,,,Applied,agency,3,Bootcamp,63242.0,,Group C,50+,False
+C0045,Lucas Harris,data analyst,hr,dallas,South,John Patel,2024-01-09,2024-01-14,2024-01-20,,Offered,agency,7,Master's,101965.0,100595.0,Group D,50+,False
+C0387,Mason Brown,recruiting specialist,operations,miami,South,Maria Gomez,2024-12-23,2025-01-09,2025-01-12,2025-01-21,Hired,indeed,1,Bachelor's,103271.0,103356.0,Group D,30-39,False
+C0066,Sophia Brown,recruiter,people analytics,phoenix,West,Kevin Chen,2024-01-05,,,,Applied,company website,4,Bootcamp,93702.0,,Group C,50+,False
+C0086,Liam Johnson,business analyst,people analytics,seattle,West,Kevin Chen,2024-02-26,2024-03-09,2024-03-18,,Offered,company website,5,Associate,78174.0,81807.0,Group B,20-29,False
+C0243,Amelia Harris,workforce analyst,recruiting,chicago,Midwest,Ashley Brown,2024-09-03,2024-09-08,,,Rejected,agency,10,Associate,57084.0,,Group C,40-49,False
+C0187,Liam Martin,operations analyst,operations,atlanta,South,Maria Gomez,2024-07-29,2024-08-02,,,Interviewed,agency,12,Associate,101491.0,,Group A,30-39,False
+C0160,Lucas Harris,business analyst,recruiting,seattle,West,John Patel,2024-05-09,2024-05-23,,,Rejected,linkedin,9,Master's,84501.0,,Group B,30-39,False
+C0013,Liam Taylor,recruiter,recruiting,denver,West,Sarah Lee,2024-10-19,2024-11-06,,,Interviewed,company website,11,Bootcamp,107827.0,,Group B,30-39,False
+C0036,Mia Jackson,hr analyst,hr,dallas,South,Kevin Chen,2024-08-03,2024-08-18,,,Interviewed,career fair,3,Bootcamp,104584.0,,Group D,20-29,False
+C0029,Charlotte Smith,talent coordinator,operations,seattle,West,Sarah Lee,2024-12-07,2024-12-23,,,Rejected,agency,8,Associate,,,Group A,40-49,False
+C0171,Mason Thomas,recruiting specialist,operations,seattle,West,David Kim,2024-07-22,,,,Applied,company website,5,Associate,61641.0,,Group B,50+,False
+C0143,Elijah White,operations analyst,recruiting,dallas,South,Sarah Lee,2024-09-23,2024-10-10,,,Rejected,company website,5,Master's,105999.0,,Group B,30-39,False
+C0337,Amelia Harris,recruiting specialist,hr,atlanta,South,Ashley Brown,2024-03-20,2024-04-06,,,Interviewed,referral,1,Bootcamp,84808.0,,Group C,30-39,False
+C0319,Charlotte Johnson,operations analyst,hr,atlanta,South,Maria Gomez,2024-05-26,2024-06-12,,,Interviewed,referral,6,Bootcamp,90217.0,,Group D,20-29,False
+C0222,Mason Martin,recruiter,operations,miami,South,Maria Gomez,2024-10-14,2024-10-28,,,Rejected,indeed,2,Bootcamp,96345.0,,Group D,40-49,False
+C0096,Noah Harris,workforce analyst,operations,miami,South,David Kim,2024-03-13,2024-03-27,,,Rejected,agency,9,Master's,93490.0,,Group C,20-29,False
+C0052,Amelia Smith,talent coordinator,operations,miami,South,David Kim,2024-10-05,,,,Applied,career fair,6,Master's,57521.0,,Group C,30-39,False
+C0241,Olivia Anderson,data analyst,people analytics,chicago,Midwest,John Patel,2024-05-17,2024-06-02,2024-06-12,2024-06-14,Hired,company website,10,Master's,63548.0,71332.0,Group B,30-39,False
+C0317,James Brown,hr analyst,people analytics,chicago,Midwest,John Patel,2024-10-17,2024-10-21,2024-10-29,,Offered,career fair,4,Associate,86840.0,83461.0,Group D,40-49,False
+C0323,Noah Anderson,hr analyst,recruiting,seattle,West,Maria Gomez,2024-03-28,2024-03-31,,,Interviewed,indeed,2,Associate,84520.0,,Group D,30-39,False
+C0179,Mia Jackson,hr analyst,hr,seattle,West,Kevin Chen,2024-12-26,2025-01-04,2025-01-09,2025-01-15,Hired,linkedin,6,Master's,50291.0,57617.0,Group D,50+,False
+C0042,Amelia Martin,recruiter,recruiting,denver,West,Ashley Brown,2024-09-07,2024-09-13,2024-09-21,2024-09-28,Hired,career fair,6,Bachelor's,103892.0,109305.0,Group C,20-29,False
+C0207,Ava Smith,workforce analyst,recruiting,phoenix,West,Ashley Brown,2024-07-11,2024-07-23,2024-07-26,2024-07-31,Hired,referral,12,Bachelor's,93077.0,96757.0,Group C,20-29,False
+C0283,Isabella Harris,recruiter,operations,miami,South,Ashley Brown,2024-08-30,2024-09-07,,,Interviewed,linkedin,10,Bootcamp,52019.0,,Group D,50+,False
+C0255,Ava Taylor,data analyst,operations,seattle,West,David Kim,2024-11-12,2024-11-18,2024-11-24,2024-11-27,Hired,linkedin,1,Associate,83527.0,91384.0,Group B,50+,False
+C0350,Logan Martin,recruiter,hr,seattle,West,Maria Gomez,2024-01-26,,,,Applied,career fair,9,Associate,,,Group A,50+,False
+C0005,Olivia Martin,hr analyst,hr,atlanta,South,Kevin Chen,2024-01-17,2024-01-30,,,Interviewed,career fair,3,Master's,103857.0,,Group C,20-29,False
+C0257,Harper Thomas,talent coordinator,recruiting,chicago,Midwest,David Kim,2024-02-08,2024-02-14,,,Rejected,linkedin,12,Bootcamp,83535.0,,Group B,20-29,False
+C0377,Noah Taylor,workforce analyst,people analytics,chicago,Midwest,Unknown,2024-05-10,2024-05-15,2024-05-21,2024-05-27,Hired,referral,11,Master's,68456.0,71757.0,Group A,30-39,False
+C0101,Amelia Jackson,workforce analyst,hr,phoenix,West,Ashley Brown,2024-12-30,2025-01-18,,,Rejected,indeed,8,Bachelor's,56723.0,,Group D,40-49,False
+C0227,Noah Johnson,operations analyst,hr,seattle,West,John Patel,2024-08-08,,,,Applied,agency,11,Bachelor's,52031.0,,Group C,50+,False
+C0214,Olivia Smith,recruiter,hr,boston,Northeast,John Patel,2024-03-27,2024-04-12,,,Rejected,linkedin,7,Associate,53318.0,,Group A,20-29,False
+C0172,Ethan Anderson,recruiting specialist,hr,denver,West,Kevin Chen,2024-10-30,2024-11-19,,,Rejected,referral,9,Bootcamp,63094.0,,Group C,20-29,False
+C0099,Elijah Smith,operations analyst,hr,seattle,West,John Patel,2024-12-12,,,,Applied,indeed,6,Master's,73874.0,,Group D,20-29,False
+C0293,Liam Thomas,recruiter,operations,miami,South,Ashley Brown,2024-02-09,2024-02-28,2024-03-05,2024-03-13,Hired,company website,9,Bootcamp,92817.0,91468.0,Group D,40-49,False
+C0216,Mia Anderson,recruiting specialist,people analytics,chicago,Northeast,Sarah Lee,2024-09-26,2024-10-06,,,Interviewed,linkedin,10,Master's,107976.0,,Group D,30-39,False
+C0062,Mason Brown,recruiting specialist,recruiting,atlanta,South,Ashley Brown,2024-08-21,2024-08-24,,,Interviewed,company website,8,Bachelor's,109666.0,,Group D,20-29,False
+C0048,Evelyn Brown,business analyst,recruiting,chicago,Midwest,Ashley Brown,2024-05-25,2024-06-12,2024-06-21,2024-06-30,Hired,referral,0,Master's,87621.0,88203.0,Group D,20-29,False
+C0033,Harper Jackson,talent coordinator,hr,chicago,Midwest,Sarah Lee,2024-03-09,2024-03-26,,,Interviewed,career fair,1,Bootcamp,79914.0,,Group A,30-39,False
+C0268,Charlotte Smith,recruiter,people analytics,boston,Northeast,David Kim,2024-01-25,2024-02-14,,,Rejected,company website,8,Master's,98248.0,,Group D,20-29,False
+C0201,Noah White,data analyst,operations,atlanta,South,Sarah Lee,2024-09-21,2024-10-02,2024-10-06,2024-10-13,Hired,linkedin,5,Bachelor's,84275.0,81354.0,Group B,50+,False
+C0375,Elijah Taylor,talent coordinator,recruiting,dallas,South,Ashley Brown,2024-06-11,2024-06-22,,,Rejected,agency,6,Bachelor's,,,Group D,40-49,False
+C0028,Emma Johnson,business analyst,hr,miami,South,Sarah Lee,2024-02-29,2024-03-15,2024-03-20,2024-03-26,Hired,linkedin,9,Associate,83516.0,79243.0,Group C,50+,False
+C0231,Isabella Brown,recruiting specialist,recruiting,miami,South,Kevin Chen,2024-12-07,2024-12-13,,,Interviewed,career fair,12,Associate,95643.0,,Group A,30-39,False
+C0261,Noah Jackson,recruiting specialist,people analytics,atlanta,South,Ashley Brown,2024-07-29,2024-08-15,2024-08-17,2024-08-20,Hired,career fair,7,Bachelor's,57401.0,56687.0,Group B,50+,False
+C0289,Amelia White,recruiter,hr,dallas,South,Maria Gomez,2024-01-10,2024-01-29,,,Rejected,indeed,11,Master's,54941.0,,Group C,20-29,False
+C0163,Noah Harris,data analyst,hr,phoenix,West,David Kim,2024-12-02,2024-12-06,2024-12-10,,Offered,company website,8,Bachelor's,86930.0,87082.0,Group A,40-49,False
+C0358,Isabella Thomas,operations analyst,operations,phoenix,West,Ashley Brown,2024-04-25,2024-05-02,,,Rejected,referral,8,Associate,68362.0,,Group D,20-29,False
+C0139,Logan Anderson,hr analyst,recruiting,denver,West,Maria Gomez,2024-06-16,2024-06-21,2024-06-29,2024-07-11,Hired,company website,6,Master's,83769.0,80331.0,Group B,50+,False
+C0063,Ava Jackson,hr analyst,recruiting,boston,Northeast,Maria Gomez,2024-09-30,2024-10-15,2024-10-22,2024-11-03,Hired,referral,10,Bootcamp,106317.0,113092.0,Group A,40-49,False
+C0136,Harper Johnson,hr analyst,recruiting,atlanta,South,Kevin Chen,2024-06-13,2024-06-25,,,Rejected,agency,12,Bootcamp,68824.0,,Group D,30-39,False
+C0129,Ethan Harris,recruiting specialist,operations,boston,Northeast,Sarah Lee,2024-12-18,2024-12-21,,,Interviewed,referral,12,Bachelor's,108901.0,,Group D,40-49,False
+C0009,Logan Smith,business analyst,hr,dallas,South,David Kim,2024-10-03,2024-10-22,,,Rejected,referral,12,Master's,60587.0,,Group B,40-49,False
+C0065,Logan Brown,business analyst,recruiting,chicago,Midwest,Maria Gomez,2024-07-29,2024-08-06,,,Interviewed,linkedin,3,Associate,84810.0,,Group D,30-39,False
+C0301,Lucas White,talent coordinator,recruiting,chicago,South,Ashley Brown,2024-03-01,2024-03-20,2024-03-22,,Offered,company website,9,Master's,84245.0,85389.0,Group A,20-29,False
+C0015,Ethan Johnson,talent coordinator,hr,phoenix,West,Ashley Brown,2024-02-08,,,,Applied,career fair,3,Master's,107310.0,,Group C,50+,False
+C0157,Mason Martin,talent coordinator,people analytics,chicago,West,Maria Gomez,2024-06-29,2024-07-07,,,Rejected,career fair,11,Bootcamp,102099.0,,Group D,30-39,False
+C0041,Lucas Thomas,hr analyst,recruiting,atlanta,South,Maria Gomez,2024-02-08,2024-02-18,2024-02-21,2024-03-05,Hired,linkedin,11,Associate,62997.0,70653.0,Group D,50+,False
+C0398,Elijah Anderson,workforce analyst,operations,chicago,Midwest,Sarah Lee,2024-03-13,2024-04-01,2024-04-07,,Offered,company website,11,Associate,55247.0,57864.0,Group A,50+,False
+C0342,Olivia Anderson,recruiter,hr,dallas,South,Sarah Lee,2024-05-07,2024-05-15,,,Interviewed,agency,8,Bootcamp,93049.0,,Group B,30-39,False
+C0217,Evelyn Smith,workforce analyst,operations,boston,Northeast,Ashley Brown,2024-06-12,2024-06-22,,,Interviewed,career fair,2,Associate,51708.0,,Group D,40-49,False
+C0280,Evelyn Harris,data analyst,recruiting,phoenix,West,David Kim,2024-12-25,2025-01-10,2025-01-13,2025-01-26,Hired,agency,8,Bootcamp,104312.0,110552.0,Group A,30-39,False
+C0381,Liam Anderson,workforce analyst,recruiting,boston,Northeast,John Patel,2024-07-10,2024-07-14,2024-07-19,,Offered,referral,2,Associate,57355.0,53872.0,Group B,40-49,False
+C0237,Emma Thomas,data analyst,operations,miami,South,Kevin Chen,2024-06-13,2024-06-24,2024-07-02,2024-07-13,Hired,agency,11,Master's,79039.0,84615.0,Group B,40-49,False
+C0208,Mia Jackson,recruiting specialist,recruiting,chicago,South,David Kim,2024-02-13,,,,Applied,referral,7,Master's,99014.0,,Group D,40-49,False
+C0213,Logan Johnson,hr analyst,recruiting,chicago,Midwest,Sarah Lee,2024-05-12,,,,Applied,indeed,9,Bootcamp,88411.0,,Group C,20-29,False
+C0296,Sophia Jackson,data analyst,hr,chicago,Midwest,John Patel,2024-05-12,2024-05-20,2024-05-30,2024-06-07,Hired,company website,0,Master's,60901.0,65720.0,Group A,30-39,False
+C0384,Noah Harris,business analyst,recruiting,miami,South,David Kim,2024-08-13,2024-08-19,,,Interviewed,indeed,8,Master's,70915.0,,Group C,40-49,False
+C0252,Noah Jackson,business analyst,hr,dallas,South,Sarah Lee,2024-06-24,2024-07-12,,,Rejected,referral,10,Bootcamp,58768.0,,Group C,50+,False
+C0385,Lucas Brown,hr analyst,operations,dallas,South,Sarah Lee,2024-05-18,2024-05-25,2024-05-31,2024-06-11,Hired,company website,8,Bachelor's,70872.0,69883.0,Group B,40-49,False
+C0304,Sophia Johnson,talent coordinator,people analytics,denver,West,Ashley Brown,2024-02-16,2024-02-23,2024-03-03,2024-03-14,Hired,company website,10,Bachelor's,50346.0,52479.0,Group B,50+,False
+C0270,Lucas Jackson,operations analyst,operations,boston,Northeast,John Patel,2024-11-15,2024-11-27,2024-12-04,,Offered,indeed,3,Associate,63743.0,69759.0,Group C,30-39,False
+C0202,Lucas Johnson,data analyst,operations,seattle,West,Maria Gomez,2024-01-29,,,,Applied,company website,8,Bachelor's,73601.0,,Group D,50+,False
+C0162,Olivia Jackson,workforce analyst,people analytics,boston,Northeast,Sarah Lee,2024-06-18,,,,Applied,agency,6,Master's,92264.0,,Group A,50+,False
+C0044,Logan Martin,workforce analyst,operations,chicago,Midwest,Kevin Chen,2024-11-01,,,,Applied,referral,5,Master's,68327.0,,Group C,40-49,False
+C0218,Emma Anderson,data analyst,people analytics,denver,West,Ashley Brown,2024-01-29,2024-02-08,,,Rejected,indeed,4,Bachelor's,84975.0,,Group B,30-39,False
+C0191,Liam Smith,recruiter,people analytics,chicago,Midwest,Sarah Lee,2024-03-08,2024-03-20,2024-03-24,,Offered,indeed,11,Bachelor's,109598.0,109087.0,Group D,30-39,False
+C0310,Lucas Johnson,workforce analyst,hr,phoenix,West,Maria Gomez,2024-07-23,2024-08-05,,,Rejected,career fair,4,Bachelor's,56095.0,,Group C,30-39,False
+C0260,Noah Jackson,workforce analyst,people analytics,miami,South,Kevin Chen,2024-01-31,2024-02-08,,,Rejected,agency,2,Bootcamp,95624.0,,Group B,20-29,False
+C0106,Evelyn Smith,talent coordinator,hr,miami,South,Kevin Chen,2024-02-13,2024-03-03,2024-03-10,2024-03-13,Hired,linkedin,10,Master's,93792.0,97410.0,Group D,30-39,False
+C0054,Harper White,recruiter,recruiting,seattle,West,David Kim,2024-10-21,2024-10-24,2024-10-30,2024-11-10,Hired,referral,10,Bachelor's,104785.0,100444.0,Group A,30-39,False
+C0002,Mia Harris,data analyst,hr,seattle,West,John Patel,2024-03-20,2024-03-29,2024-04-05,2024-04-08,Hired,career fair,5,Bachelor's,68210.0,64729.0,Group B,50+,False
+C0050,Evelyn Jackson,talent coordinator,people analytics,boston,Northeast,Kevin Chen,2024-02-20,2024-02-29,,,Rejected,referral,9,Bootcamp,98502.0,,Group C,20-29,False
+C0081,Mason Jackson,recruiter,operations,seattle,West,Maria Gomez,2024-02-13,2024-02-18,,,Interviewed,agency,1,Master's,104511.0,,Group D,20-29,False
+C0035,Elijah White,talent coordinator,operations,boston,Northeast,Sarah Lee,2024-03-11,2024-03-18,,,Interviewed,agency,8,Associate,55280.0,,Group C,40-49,False
+C0264,Mia Johnson,recruiting specialist,people analytics,boston,Northeast,Sarah Lee,2024-07-30,2024-08-03,2024-08-13,,Offered,career fair,1,Bachelor's,76439.0,80435.0,Group D,20-29,False
+C0092,Olivia Brown,recruiting specialist,people analytics,boston,Northeast,David Kim,2024-08-28,2024-09-14,2024-09-20,2024-10-04,Hired,company website,7,Associate,54475.0,53975.0,Group C,30-39,False
+C0340,Liam Taylor,recruiter,people analytics,phoenix,West,Sarah Lee,2024-04-23,2024-04-28,2024-04-30,2024-05-05,Hired,linkedin,0,Bootcamp,74009.0,79752.0,Group D,40-49,False
+C0053,Mia Brown,business analyst,hr,dallas,South,Sarah Lee,2024-06-04,2024-06-19,2024-06-25,2024-07-05,Hired,indeed,7,Associate,95133.0,98980.0,Group D,20-29,False
+C0346,Emma Anderson,talent coordinator,hr,denver,West,Sarah Lee,2024-03-20,2024-03-27,,,Rejected,agency,7,Master's,73308.0,,Group A,20-29,False
+C0265,Emma Johnson,business analyst,hr,boston,Northeast,Maria Gomez,2024-11-13,2024-12-01,,,Rejected,referral,8,Master's,100293.0,,Group D,40-49,False
+C0242,Emma White,hr analyst,hr,chicago,Midwest,John Patel,2024-06-27,2024-07-14,2024-07-20,2024-07-25,Hired,referral,6,Associate,105809.0,108455.0,Group C,50+,False
+C0014,Mia White,workforce analyst,hr,dallas,South,Sarah Lee,2024-12-10,2024-12-16,2024-12-18,,Offered,agency,11,Bootcamp,53550.0,55146.0,Group D,50+,False
+C0316,Charlotte Taylor,workforce analyst,operations,denver,West,Kevin Chen,2024-04-30,2024-05-20,2024-05-28,,Offered,referral,11,Master's,67691.0,68931.0,Group B,20-29,False
+C0089,Logan Johnson,operations analyst,people analytics,seattle,West,David Kim,2024-11-12,2024-11-29,2024-12-06,,Offered,agency,5,Bachelor's,61263.0,57706.0,Group D,20-29,False
+C0274,Evelyn Smith,data analyst,operations,phoenix,West,Ashley Brown,2024-03-31,2024-04-05,,,Rejected,career fair,4,Associate,79413.0,,Group B,30-39,False
+C0167,Noah Johnson,data analyst,operations,boston,Northeast,Maria Gomez,2024-10-11,,,,Applied,referral,7,Bachelor's,86502.0,,Group B,50+,False
+C0329,Lucas Martin,recruiting specialist,hr,denver,West,Sarah Lee,2024-03-05,,,,Applied,indeed,4,Bachelor's,67641.0,,Group B,20-29,False
+C0135,Lucas Harris,business analyst,hr,dallas,South,Ashley Brown,2024-01-27,2024-02-02,2024-02-10,2024-02-17,Hired,agency,10,Master's,65259.0,72012.0,Group A,30-39,False
+C0307,Emma Brown,recruiter,operations,seattle,West,Maria Gomez,2024-05-25,2024-06-14,,,Interviewed,agency,1,Master's,86018.0,,Group A,20-29,False
+C0320,Ava Brown,operations analyst,people analytics,seattle,West,Sarah Lee,2024-12-29,,,,Applied,linkedin,10,Master's,69094.0,,Group C,40-49,False
+C0244,Ethan Anderson,operations analyst,operations,miami,South,David Kim,2024-05-03,2024-05-07,,,Rejected,agency,8,Associate,,,Group B,30-39,False
+C0055,Sophia White,recruiting specialist,operations,atlanta,South,Ashley Brown,2024-06-19,2024-07-02,2024-07-05,2024-07-09,Hired,career fair,5,Bootcamp,76761.0,77164.0,Group A,50+,False
+C0364,James Taylor,data analyst,hr,boston,Northeast,Ashley Brown,2024-01-22,2024-02-06,2024-02-13,2024-02-21,Hired,career fair,6,Bootcamp,100870.0,105888.0,Group B,50+,False
+C0051,James Anderson,recruiter,hr,phoenix,West,John Patel,2024-08-28,,,,Applied,company website,11,Bachelor's,88916.0,,Group D,50+,False
+C0175,Mia Thomas,hr analyst,recruiting,chicago,West,Maria Gomez,2024-09-22,,,,Applied,career fair,8,Bachelor's,98945.0,,Group C,30-39,False
+C0190,Logan Thomas,recruiter,people analytics,phoenix,West,Kevin Chen,2024-03-07,2024-03-25,2024-04-01,,Offered,indeed,8,Associate,87875.0,94057.0,Group C,40-49,False
+C0188,Lucas Brown,hr analyst,hr,atlanta,South,David Kim,2024-05-17,2024-06-02,,,Rejected,referral,9,Bootcamp,91445.0,,Group D,30-39,False
+C0170,Charlotte Anderson,recruiting specialist,recruiting,denver,West,Maria Gomez,2024-06-04,2024-06-07,2024-06-15,2024-06-22,Hired,indeed,1,Bootcamp,58879.0,64040.0,Group B,50+,False
+C0059,Amelia Harris,business analyst,people analytics,chicago,Northeast,Kevin Chen,2024-03-10,2024-03-15,2024-03-21,,Offered,indeed,9,Master's,83308.0,90967.0,Group D,30-39,False
+C0049,Sophia Smith,business analyst,people analytics,dallas,South,Sarah Lee,2024-06-04,2024-06-09,2024-06-14,,Offered,career fair,12,Bachelor's,86886.0,83826.0,Group B,30-39,False
+C0345,James Jackson,business analyst,operations,boston,Northeast,Kevin Chen,2024-06-03,,,,Applied,career fair,8,Bachelor's,58852.0,,Group C,20-29,False
+C0236,Liam Brown,business analyst,people analytics,chicago,South,Ashley Brown,2024-05-01,2024-05-05,2024-05-14,2024-05-20,Hired,company website,5,Bootcamp,95253.0,96355.0,Group A,50+,False
+C0253,Isabella Taylor,hr analyst,people analytics,chicago,Midwest,John Patel,2024-03-27,2024-04-02,2024-04-09,2024-04-22,Hired,indeed,9,Master's,83071.0,88729.0,Group B,20-29,False
+C0022,Amelia Martin,talent coordinator,operations,phoenix,West,David Kim,2024-08-04,2024-08-15,,,Rejected,agency,1,Bootcamp,91568.0,,Group C,20-29,False
+C0314,Liam Harris,workforce analyst,people analytics,chicago,Midwest,Ashley Brown,2024-08-23,2024-09-05,,,Interviewed,referral,11,Master's,83961.0,,Group D,20-29,False
+C0161,Lucas Jackson,recruiter,operations,seattle,West,Kevin Chen,2024-11-28,2024-12-02,,,Interviewed,company website,10,Master's,106244.0,,Group C,20-29,False
+C0277,Evelyn Harris,workforce analyst,recruiting,denver,West,John Patel,2024-11-12,2024-12-01,2024-12-10,2024-12-20,Hired,indeed,3,Associate,99326.0,106648.0,Group C,40-49,False
+C0192,Olivia Thomas,business analyst,recruiting,denver,West,David Kim,2024-02-16,,,,Applied,agency,6,Bootcamp,92957.0,,Group C,30-39,False
+C0386,Sophia Johnson,business analyst,operations,boston,Northeast,Unknown,2024-08-06,,,,Applied,indeed,0,Bachelor's,55643.0,,Group A,50+,False
+C0294,Elijah Jackson,data analyst,operations,boston,Northeast,Kevin Chen,2024-09-20,,,,Applied,company website,3,Master's,,,Group D,30-39,False
+C0344,Sophia Harris,recruiting specialist,operations,denver,West,Ashley Brown,2024-10-15,2024-11-04,,,Rejected,referral,9,Bootcamp,65775.0,,Group D,40-49,False
+C0258,Lucas Taylor,recruiting specialist,operations,miami,South,Kevin Chen,2024-12-12,,,,Applied,linkedin,5,Master's,102533.0,,Group A,40-49,False
+C0150,Ethan Taylor,business analyst,hr,phoenix,West,Kevin Chen,2024-11-25,2024-12-10,,,Interviewed,referral,0,Master's,72571.0,,Group D,50+,False
+C0131,Ethan Jackson,hr analyst,people analytics,phoenix,West,Kevin Chen,2024-10-14,2024-10-27,2024-11-05,2024-11-15,Hired,company website,8,Bootcamp,63588.0,64761.0,Group A,30-39,False
+C0152,Ava White,data analyst,people analytics,seattle,West,Ashley Brown,2024-02-10,,,,Applied,company website,5,Master's,92382.0,,Group C,30-39,False
+C0360,Ava Taylor,data analyst,hr,atlanta,South,Maria Gomez,2024-03-21,2024-04-03,2024-04-06,2024-04-16,Hired,agency,10,Master's,87017.0,90749.0,Group D,30-39,False
+C0100,Mia White,business analyst,people analytics,phoenix,West,Ashley Brown,2024-08-13,2024-08-30,,,Interviewed,indeed,10,Bootcamp,87383.0,,Group B,40-49,False
+C0373,Amelia Thomas,recruiter,recruiting,dallas,South,Kevin Chen,2024-07-03,,,,Applied,indeed,11,Associate,87943.0,,Group B,50+,False
+C0088,Harper Jackson,hr analyst,hr,seattle,West,Ashley Brown,2024-08-11,2024-08-14,,,Interviewed,agency,11,Associate,52772.0,,Group A,50+,False
+C0331,Ethan Johnson,hr analyst,recruiting,miami,South,Kevin Chen,2024-01-07,2024-01-13,2024-01-18,,Offered,linkedin,6,Master's,104280.0,105584.0,Group B,40-49,False
+C0215,Mason White,data analyst,people analytics,seattle,West,John Patel,2024-03-17,2024-03-21,,,Interviewed,referral,7,Master's,107896.0,,Group C,40-49,False
+C0122,Amelia White,recruiter,recruiting,atlanta,South,Kevin Chen,2024-06-12,2024-06-26,2024-07-04,,Offered,career fair,5,Master's,106458.0,103600.0,Group C,30-39,False
+C0021,Olivia Taylor,operations analyst,operations,atlanta,South,Kevin Chen,2024-02-29,2024-03-06,2024-03-16,2024-03-20,Hired,company website,2,Bachelor's,67332.0,66794.0,Group C,20-29,False
+C0189,Mason White,recruiter,recruiting,seattle,West,Ashley Brown,2024-01-02,2024-01-07,,,Interviewed,agency,5,Associate,88139.0,,Group D,50+,False
+C0072,Mason Smith,business analyst,recruiting,boston,Northeast,Maria Gomez,2024-04-29,2024-05-17,2024-05-19,2024-05-30,Hired,agency,1,Associate,94226.0,98424.0,Group D,40-49,False
+C0107,Evelyn Harris,data analyst,people analytics,boston,Northeast,Sarah Lee,2024-02-04,2024-02-18,,,Interviewed,agency,5,Associate,101676.0,,Group C,20-29,False
+C0271,Ava Brown,operations analyst,recruiting,denver,West,Ashley Brown,2024-09-24,2024-09-30,2024-10-02,2024-10-10,Hired,career fair,12,Bootcamp,50836.0,48217.0,Group C,50+,False
+C0349,Mason Smith,business analyst,recruiting,denver,West,Ashley Brown,2024-07-20,,,,Applied,company website,10,Master's,97944.0,,Group B,20-29,False
+C0103,Emma Jackson,data analyst,people analytics,denver,West,John Patel,2024-12-31,2025-01-13,,,Rejected,career fair,5,Associate,56493.0,,Group B,20-29,False
